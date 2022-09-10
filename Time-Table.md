@@ -27,7 +27,7 @@ Method: GET
 
 Note: Not sure what this is, returns an empty array... 
 
-I Didn't replace dates either as they may become helpful.
+I Didn't replace dates here as they may become helpful.
 
 ## Holidays
 Path: `/api/TimeTable/GetHolidays/<school>`
