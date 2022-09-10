@@ -16,6 +16,7 @@ API base url: `zapppasprd.tdsb.on.ca` port `443`, or HTTPS.
 All requests should have a `X-Client-App-Info` header, or the server will respond with the following:
 <details>
 <summary>Response</summary>
+
 ```
 {
     "error": "invalid_grant",   
@@ -23,6 +24,7 @@ All requests should have a `X-Client-App-Info` header, or the server will respon
     "httpStatusCode": "911"
 }
 ```
+
 </details>
 Example header: X-Client-App-Info: Android||2022Sep09194044P|False|1.0.6|False|197|False)
 
