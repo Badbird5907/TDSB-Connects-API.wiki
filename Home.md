@@ -10,6 +10,10 @@ This project is still under construction so feel free to contribute!
 | [My Day](https://github.com/Badbird5907/TDSB-API-Mappings/wiki/My-Day) |
 | [Timetable](https://github.com/Badbird5907/TDSB-API-Mappings/wiki/Time-Table) |
 
+App Download:
+[Google Play](https://play.google.com/store/apps/details?id=ca.on.tdsb.mobile&hl=en_CA&gl=US)
+[Apple](https://apps.apple.com/ca/app/tdsb-connects/id1490314883)
+
 # API Info
 API base url: `zapppasprd.tdsb.on.ca` port `443`, or HTTPS.
 
