@@ -25,7 +25,9 @@ Note: Also returns some other planner things, looks like it's unused though.
 Path: `/api/TimeTable/GetDayNameDayCycle/<school>/20222023/Regular/05092022/09092022`
 Method: GET
 
-Note: Not sure what this is, returns an empty array... Didn't replace dates either as they may become helpful.
+Note: Not sure what this is, returns an empty array... 
+
+I Didn't replace dates either as they may become helpful.
 
 ## Holidays
 Path: `/api/TimeTable/GetHolidays/<school>`
