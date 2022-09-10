@@ -9,3 +9,34 @@ This project is still under construction so feel free to contribute!
 | [Help & Feedback](https://github.com/Badbird5907/TDSB-API-Mappings/wiki/Help-&-Feedback) |
 | [My Day](https://github.com/Badbird5907/TDSB-API-Mappings/wiki/My-Day) |
 | [Timetable](https://github.com/Badbird5907/TDSB-API-Mappings/wiki/Time-Table) |
+
+# API Info
+API base url: `zapppasprd.tdsb.on.ca` port `443`, or HTTPS.
+
+All requests should have a `X-Client-App-Info` header, or the server will respond with the following:
+<details>
+<summary>Response</summary>
+```
+{
+    "error": "invalid_grant",   
+    "errorDescription": "You are using an older version of the TDSB Connects app. Please download the latest version from the play store.",
+    "httpStatusCode": "911"
+}
+```
+</details>
+Example header: X-Client-App-Info: Android||2022Sep09194044P|False|1.0.6|False|197|False)
+
+Authenticated requests use Bearer Authentication.
+
+Example header:
+`Authentication: Bearer <token>`
+
+It is currently unknown how accounts are authorized.
+
+School IDs are a four digit number, for example 0110
+
+Dates are represented like this: DDMMYYYY, so for example 12092022, for 12/09/2022 or 12th of September, 2022
+
+Date & Time seems to be represented like this: `year-month-dayThour:minute:second-utcoffset:00`, 
+
+For example `2022-09-10T10:00:00-04:00` wouuld be 2022/09/10 10 AM EST (-4 UTC offset)
