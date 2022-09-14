@@ -3,7 +3,7 @@ Note: Most of this (authentication) info from [tylertian123/pytdsbconnects/](htt
 
 Send requests with the `Content-Type: x-www-form-urlencoded` header unless noted.
 
-# Logging in
+## Logging in
 Path: `/token` POST
 
 Body: 
@@ -12,3 +12,14 @@ Body:
 | username   	| <9 digit student id #> 	|
 | password   	| <password\>             	|
 | grant_type 	| password               	|
+
+Description:
+Returns a bearer access token to send with all authenticated requests. Along with a refresh token, its creation & expiry timestamp.
+
+## Using the refresh token
+Path: `/token` POST
+Body: 
+|     key    	| value                  	|
+|:----------:	|------------------------	|
+| refresh_token | refresh token returned on login 	|
+| grant_type 	| refresh_token               	|
