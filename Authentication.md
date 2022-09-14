@@ -10,5 +10,5 @@ Body:
 |     key    	| value                  	|
 |:----------:	|------------------------	|
 | username   	| <9 digit student id #> 	|
-| password   	| <password>             	|
+| password   	| <password\>             	|
 | grant_type 	| password               	|
