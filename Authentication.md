@@ -15,7 +15,7 @@ Body:
 
 Description:
 Returns a bearer access token to send with all authenticated requests. Along with a refresh token, its creation & expiry timestamp.
-The refresh token expiry (`refresh_token_expires_in`) is in unix timestamps.
+The refresh token expiry (`refresh_token_expires_in`) is in unix seconds.
 ## Using the refresh token
 Path: `/token` POST
 Body: 
