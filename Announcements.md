@@ -1,5 +1,8 @@
 ## Announcements
-Path: `/api/Announcement/D2L/GetNews/<school id, if there is a zero in front, remove it>/filter/Published/skip/<start>/take/<end>`
+Path: `/api/Announcement/D2L/GetNews/<school id>/filter/Published/skip/<start>/take/<end>`
+
+For school id, if there's a zero in front of it, remove it.
+
 <details>
 <summary>Notes</summary>
 This one's interesting...
