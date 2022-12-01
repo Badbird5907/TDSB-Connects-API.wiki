@@ -47,4 +47,4 @@ Dates are represented like this: DDMMYYYY, so for example 12092022, for 12/09/20
 
 Date & Time seems to be represented like this: `year-month-dayThour:minute:second-utcoffset:00`, 
 
-For example `2022-09-10T10:00:00-04:00` wouuld be 2022/09/10 10 AM EST (-4 UTC offset)
+For example `2022-09-10T10:00:00-04:00` would be `2022/09/10 10 AM EST` (-4 UTC offset)
