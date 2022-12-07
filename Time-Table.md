@@ -6,6 +6,7 @@ Method: GET
 <details>
 <summary>Notes</summary>
 Not sure why you need to supply date twice
+Date is formatted like this: ddmmyyyy, example: 07122022
 
 Description: Retuns the user's timetable, including:
 
