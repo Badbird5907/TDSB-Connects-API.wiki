@@ -43,7 +43,7 @@ It is currently unknown how accounts are authorized.
 
 School IDs are a four digit number, for example 0110
 
-Dates are represented like this: DDMMYYYY, so for example 12092022, for 12/09/2022 or 12th of September, 2022
+Dates (in paths) are represented like this: DDMMYYYY, so for example 12092022, for 12/09/2022 or 12th of September, 2022
 
 Date & Time seems to be represented like this: `year-month-dayThour:minute:second-utcoffset:00`, 
 
