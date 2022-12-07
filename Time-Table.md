@@ -5,7 +5,10 @@ Method: GET
 
 <details>
 <summary>Notes</summary>
-Not sure why you need to supply date twice
+~~Not sure why you need to supply date twice~~
+
+**Edit:** After further testing, not supplying two different dates returns a range for the timetable, and only one date will return that date's timetable.
+
 Date is formatted like this: ddmmyyyy, example: 07122022
 
 Description: Retuns the user's timetable, including:
