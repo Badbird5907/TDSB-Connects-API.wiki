@@ -39,7 +39,7 @@ Authenticated requests use Bearer Authentication.
 Example header:
 `Authentication: Bearer <token>`
 
-It is currently unknown how accounts are authorized.
+Please see [Authentication](https://github.com/Badbird5907/TDSB-Connects-API/wiki/Authentication#logging-in) for info on obtaining an authentication token.
 
 School IDs are a four digit number, for example 0110
 
