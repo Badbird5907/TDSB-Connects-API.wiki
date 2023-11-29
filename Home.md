@@ -45,6 +45,4 @@ School IDs are a four digit number, for example 0110
 
 Dates (in paths) are represented like this: DDMMYYYY, so for example 12092022, for 12/09/2022 or 12th of September, 2022
 
-Date & Time seems to be represented like this: `year-month-dayThour:minute:second-utcoffset:00`, 
-
-For example `2022-09-10T10:00:00-04:00` would be `2022/09/10 10 AM EST` (-4 UTC offset)
+Date & Time is represented in the [iso 8601 datetime format](https://en.wikipedia.org/wiki/ISO_8601) (`year-month-dayThour:minute:second-offset:00`)
