@@ -30,12 +30,13 @@ All requests should have a `X-Client-App-Info` header, or the server will respon
 ```
 
 </details>
-Example header: 
-X-Client-App-Info: Android||2022Sep09194044P|False|1.0.6|False|197|False)
+Example header:
+
+X-Client-App-Info: `Android||2022Sep09194044P|False|1.0.6|False|197|False)`
 
 or
 
-X-Client-App-Info `TDSBConnectsAPI||||0.0.0||2147483647|`
+X-Client-App-Info: `TDSBConnectsAPI||||0.0.0||2147483647|`
 
 
 Authenticated requests use Bearer Authentication.
