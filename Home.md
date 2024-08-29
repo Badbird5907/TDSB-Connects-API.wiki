@@ -21,7 +21,7 @@ All requests should have a `X-Client-App-Info` header, or the server will respon
 <details>
 <summary>Response</summary>
 
-```
+```json
 {
     "error": "invalid_grant",   
     "errorDescription": "You are using an older version of the TDSB Connects app. Please download the latest version from the play store.",
