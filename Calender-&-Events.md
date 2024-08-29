@@ -15,7 +15,7 @@ Method: POST
 <details>
 <summary>Contents</summary>
 
-```
+```json
 {
 	"CalendarType": "Individual",
 	"Event": {
