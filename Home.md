@@ -15,7 +15,7 @@ App Download:
 [Apple](https://apps.apple.com/ca/app/tdsb-connects/id1490314883)
 
 # API Info
-API base url: `zappsmaprd.tdsb.on.ca` port `443`, or HTTPS.
+API base url: `https://zappsmaprd.tdsb.on.ca`
 
 All requests should have a `X-Client-App-Info` header, or the server will respond with the following:
 <details>
