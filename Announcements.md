@@ -1,8 +1,6 @@
 ## Announcements
 
-**9/8/2024:** This endpoint seems to be removed.
-
-Path: `/api/Announcement/D2L/GetNews/<school id>/filter/Published/skip/<start>/take/<end>`
+Path: `/api/Announcement/D2L/GetNews/<school id>/filter/Published/skip/<start>/take/<end>/sort/0?keywords={query}`
 
 For school id, if there's a zero in front of it, remove it.
 
